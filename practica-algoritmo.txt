@@ -1,0 +1,24 @@
+Problemática:
+El usuario quiere saber cuántas letras tiene una palabra.
+
+----------------------------------------------------------------------------------------------------
+Algoritmo:
+1. Solicitar que el usuario ingrese la palabra.
+2. Ejecutar la contabilidad de cada letra de la palabra ingresada.
+3. Mostrar al usuario el resultado del proceso.
+
+----------------------------------------------------------------------------------------------------
+Pseudocódigo:
+Incio del programa
+    //Paso 1: Solicitar entrada al usuario
+    Mostrar mensaje: "Por favor, ingrese una palabra: "
+    Definir una variable palabra_ingresada con la lectura de la entrada.
+    
+    //Paso 2: Contar la cantidad de letras
+    Definir una variable cantidad_letras y asignarle la acción de conteo de palabra_ingresada.
+
+    //Paso 3: Mostrar al usuario el resultado
+    Mostrar mensaje: "La palabra ingresada tiene: ", cantidad_letras, "letras."
+Fin del programa
+
+----------------------------------------------------------------------------------------------------
